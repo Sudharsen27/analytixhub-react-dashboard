@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* Shared base styles for both dashboards (kept minimal for now). */
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Reusable utility helpers (kept small; most styling stays in Tailwind classes). */
+.bg-grid {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.glow-neon {
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.15),
+    0 0 24px rgba(56, 189, 248, 0.12),
+    0 0 60px rgba(168, 85, 247, 0.08);
+}
+
+.glass {
+  /* Use background-color (not shorthand) so gradients aren't wiped. */
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(14px);
+}
+
+.bg-hex {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 18px 18px;
+  mask-image: radial-gradient(closest-side, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.35));
+}
+
